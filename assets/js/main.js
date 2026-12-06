@@ -23,16 +23,21 @@
         var t = root.getAttribute("data-theme");
         return t === "light" || t === "dark" ? t : (mq.matches ? "dark" : "light");
       };
-      var sync = function () { toggle.setAttribute("aria-pressed", effective() === "dark" ? "true" : "false"); };
+      var sync = function () {
+        toggle.setAttribute("aria-pressed", effective() === "dark" ? "true" : "false");
+        var forced = root.getAttribute("data-theme");
+        if (forced === "light" || forced === "dark") {
+          all('meta[name="theme-color"]').forEach(function (m) {
+            m.setAttribute("content", forced === "dark" ? "#151413" : "#fbfaf7");
+          });
+        }
+      };
       toggle.hidden = false;
       sync();
       toggle.addEventListener("click", function () {
         var next = effective() === "dark" ? "light" : "dark";
         root.setAttribute("data-theme", next);
         try { localStorage.setItem("theme", next); } catch (e) {}
-        all('meta[name="theme-color"]').forEach(function (m) {
-          m.setAttribute("content", next === "dark" ? "#151413" : "#fbfaf7");
-        });
         sync();
       });
       var onMq = function () {

@@ -11,7 +11,7 @@
 - `assets/img/`：放照片的文件夹。
 - `favicon.svg`：浏览器标签页上的小图标。
 - `.nojekyll`：告诉 GitHub Pages 不要用 Jekyll 处理，请保留，内容为空。
-- `.gitignore`：列出不上传的文件。旧的 `CV.pdf` 含有私人电话号码，已被排除，不会被上传。
+- `.gitignore`：列出不上传的文件。旧的 `CV.pdf`（含有私人电话号码）和存放原始图片的 `图片/` 文件夹已被排除，不会被上传。
 
 ## 本地预览
 
@@ -25,6 +25,7 @@
 - 论文：复制论文模板，放进对应年份的分组里（新的一年需要复制整个年份分组）。`data-type` 只能是 `conference`、`journal`、`workshop`、`preprint` 之一；BibTeX 里的 `&` 要写成 `&amp;`。没有的链接整行删掉，不要留空链接。
 - 简历条目（教育、经历）：复制简历条目模板，最新的放最前面。
 - 教学与报告：照模板里的那一行格式复制即可。
+- 每年要手动改两处：页脚的 “Last updated” 日期；每年 10 月把简介里的 “second-year” 改成对应的年级。
 
 ## 更换照片
 
@@ -40,9 +41,14 @@
 
 页面里同一个人的名字和代词（比如 I、my、作者列表里的名字）都用 `<span class="m" data-e="代号">` 标出，鼠标悬停或点击其中一个，整条指代链会被高亮。只有在正文里出现两次或以上的人才需要标注，具体规则见 `index.html` 中 `COREFERENCE RULES` 的注释；拿不准时宁可不标。
 
-## 发布到 GitHub Pages
+## 更新网站
 
-1. 在 GitHub 上新建一个公开仓库，名字必须是 `YuhanXia0809.github.io`。
-2. 把这个文件夹的内容推送到该仓库的 `main` 分支。
-3. 打开仓库的 Settings，进入 Pages，在 Build and deployment 里选择 Deploy from a branch，分支选 `main`，目录选 `/ (root)`，保存。
-4. 等一两分钟，网站就会出现在 `https://yuhanxia0809.github.io/`。
+网站已经发布在 `https://yuhanxia0809.github.io/`，对应仓库 `YuhanXia0809/YuhanXia0809.github.io` 的 `main` 分支。改完文件后，在这个文件夹里运行：
+
+```
+git add -A
+git commit -m "说明这次改了什么"
+git push
+```
+
+一两分钟后线上就会更新。看到的还是旧版时，按 Ctrl+F5 强制刷新。

@@ -188,6 +188,7 @@ main { counter-reset: sec; }
 .pub-title { font-weight: 600; line-height: 1.4; margin: 0 0 var(--sp-1); overflow-wrap: anywhere; }
 .pub-title-gloss { font-weight: 400; color: var(--text-muted); }
 .pub-authors { margin: 0; }
+.pub-authors .m { white-space: nowrap; }
 .self { font-weight: 700; }
 .pub-venue { font-family: var(--font-sans); font-size: var(--fs-sm); color: var(--text-muted); margin: var(--sp-1) 0 0; }
 .pub-summary { font-style: italic; font-size: 0.9375rem; color: var(--text-muted); margin: var(--sp-1) 0 0; }
@@ -215,6 +216,9 @@ main { counter-reset: sec; }
 .section-body > h3:first-child { margin-top: 0; }
 .plain-list li { padding-block: var(--sp-1); }
 .plain-list .cv-when { padding-top: 0; margin-right: var(--sp-2); }
+.plain-list li:has(> .cv-when) { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); column-gap: var(--sp-4); align-items: baseline; }
+.plain-list li:has(> .cv-when) > .cv-when { margin-right: 0; white-space: nowrap; }
+@media (max-width: 479px) { .plain-list li:has(> .cv-when) { grid-template-columns: minmax(0, 1fr); } }
 
 /* Contact and footer */
 .contact-addr { font: normal var(--fs-sm) var(--font-sans); color: var(--text-muted); margin-top: var(--sp-4); }
@@ -247,7 +251,7 @@ main { counter-reset: sec; }
 /* Print */
 @media print {
   @page { margin: 18mm 16mm; }
-  :root { color-scheme: light; --bg: #fff; --bg-raised: #f2efe8; --text: #000; --text-muted: #444; --border: #ccc; --border-ctl: #888; --accent: #000; --accent-hover: #000; }
+  :root, :root[data-theme="dark"], :root:not([data-theme="light"]) { color-scheme: light; --bg: #fff; --bg-raised: #f2efe8; --text: #000; --text-muted: #444; --border: #ccc; --border-ctl: #888; --accent: #000; --accent-hover: #000; }
   body { background: #fff; color: #000; font-size: 10.5pt; line-height: 1.4; }
   .skip-link, .site-nav, .theme-toggle, .site-header, .pub-filter, .coref-legend, .bib, .bib-copy, .hero-photo, #news, .pub-summary, .no-print { display: none !important; }
   .pub-links a:not([data-kind="doi"]) { display: none; }
