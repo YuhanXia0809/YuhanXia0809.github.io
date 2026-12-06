@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<title>Yuhan Xia · PhD student in NLP, Queen Mary University of London</title>
+<meta name="description" content="Yuhan Xia is a PhD student at Queen Mary University of London working on disagreement in coreference resolution and on cognitive NLP. Publications, CV and contact.">
+<link rel="canonical" href="https://yuhanxia0809.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yuhan Xia">
+<meta property="og:description" content="PhD student in NLP at Queen Mary University of London: disagreement in coreference resolution, and cognitive NLP.">
+<meta property="og:url" content="https://yuhanxia0809.github.io/">
+<meta property="profile:first_name" content="Yuhan">
+<meta property="profile:last_name" content="Xia">
+<!-- When a photo exists, add: <meta property="og:image" content="https://yuhanxia0809.github.io/assets/img/profile.jpg"> -->
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yuhan Xia",
+  "alternateName": "夏宇涵",
+  "url": "https://yuhanxia0809.github.io/",
+  "jobTitle": "PhD student",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Queen Mary University of London" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Essex" },
+    { "@type": "CollegeOrUniversity", "name": "Xi'an Jiaotong-Liverpool University" },
+    { "@type": "CollegeOrUniversity", "name": "University of Liverpool" }
+  ],
+  "knowsAbout": ["Natural language processing", "Coreference resolution", "Anaphora resolution", "Human label variation", "Cognitive NLP", "Computational linguistics"],
+  "sameAs": [
+    "https://scholar.google.com/citations?user=BwIhkuIAAAAJ",
+    "https://github.com/YuhanXia0809",
+    "https://www.semanticscholar.org/author/2290243977",
+    "https://orcid.org/0009-0007-2640-6745"
+  ]
+}
+</script>
+</head>
+<body id="top">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Everything visible is in this file. Styles: assets/css/style.css. Behaviour: assets/js/main.js.
+    You should never need to touch the CSS or JS to add content.
+  - Search for "COPY-BLOCK" to find each template. Copy the whole block, paste it in the right place,
+    and edit the text.
+  - Characters: write &amp; for "&" and &lt; for "<" (also inside BibTeX).
+  - Preview: double-click index.html. Publish: commit and push; the site updates in about a minute.
+  - Names and pronouns: see "COREFERENCE RULES" inside <main>. If unsure, leave a word unmarked;
+    an unmarked mention is better than a wrong one.
+-->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Yuhan Xia</a>
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#news" data-nav="news">News</a></li>
+        <li><a href="#research" data-nav="research">Research</a></li>
+        <li><a href="#publications" data-nav="publications">Publications</a></li>
+        <li><a href="#education" data-nav="cv">CV</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark theme" hidden>
+      <svg class="icon-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="icon-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+<!--
+  COREFERENCE RULES (the hover highlighting)
+  This is a deliberately selective layer, not a full annotation in the style of OntoNotes or ARRAU:
+  people only, names and pronouns only, identity only, and no singletons.
+  Wrap a mention as <span class="m" data-e="ID">…</span>.
+  IDs: yx = Yuhan Xia, mp = Massimo Poesio, jy = Juntao Yu, yl = Yunfei Long, qz = Qingqing Zhao,
+       ycl = Yucheng Lin, gx = Ge Xu, jw = Jia Wang. A new person needs a new short ID.
+  Mark a person ONLY if they have 2+ eligible mentions (names or pronouns) in <main>; then mark
+  EVERY eligible mention of them.
+  MARK:  names as written; the span is the name plus any title ("Prof."/"Dr") and nothing else;
+         I / me / my / mine / myself (= yx);
+         he / she / his / her / they (singular) when they refer to a marked person.
+         A name in another script (the Chinese name in the heading) is a separate mention of the
+         same person.
+  DO NOT MARK: descriptions such as "my supervisor" (but do mark the "my"), "a PhD student",
+         role nouns and subjectless fragments ("Teaching assistant for …"), we / our / us,
+         organisations, emails, BibTeX. The legend and its buttons are interface text, not part
+         of the annotated text.
+  Your own name in author lists: class="m self" (this makes it bold).
+  A mention MAY contain a link (the span goes OUTSIDE the <a>, as for the two supervisors in the bio).
+  A link must NEVER contain a mention. Clicking inside a link only follows the link; it never
+  pins or unpins a highlight, but hovering still previews the chain.
+-->
+
+  <section id="about" class="hero" data-nav="about" aria-labelledby="name">
+    <div class="hero-id">
+      <h1 id="name"><span class="m" data-e="yx">Yuhan Xia</span> <span class="m name-zh" data-e="yx" lang="zh-Hans">夏宇涵</span></h1>
+      <p class="hero-role">PhD student in Natural Language Processing</p>
+      <p class="hero-affil">School of Electronic Engineering and Computer Science, Queen Mary University of London</p>
+    </div>
+
+    <!-- PHOTO (optional): put a square image at assets/img/profile.jpg (min 400x400),
+         then delete the two comment lines around the <figure>. Nothing else changes. -->
+    <!--
+    <figure class="hero-photo"><img src="assets/img/profile.jpg" alt="Yuhan Xia" width="400" height="400" decoding="async"></figure>
+    -->
+
+    <ul class="hero-links links" aria-label="Profiles and contact">
+      <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#120;&#105;&#97;&#121;&#117;&#104;&#97;&#110;&#48;&#56;&#48;&#57;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;" data-print="&#120;&#105;&#97;&#121;&#117;&#104;&#97;&#110;&#48;&#56;&#48;&#57;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=BwIhkuIAAAAJ" target="_blank" rel="me noopener" data-print="scholar.google.com/citations?user=BwIhkuIAAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/YuhanXia0809" target="_blank" rel="me noopener" data-print="github.com/YuhanXia0809">GitHub</a></li>
+      <li><a href="https://www.semanticscholar.org/author/2290243977" target="_blank" rel="me noopener" data-print="www.semanticscholar.org/author/2290243977">Semantic Scholar</a></li>
+      <li><a href="https://orcid.org/0009-0007-2640-6745" target="_blank" rel="me noopener" data-print="orcid.org/0009-0007-2640-6745">ORCID</a></li>
+      <!-- CV link: to publish a CV, put the PDF at assets/cv/Yuhan_Xia_CV.pdf and uncomment the next line.
+      <li class="no-print"><a href="assets/cv/Yuhan_Xia_CV.pdf">CV (PDF)</a></li>
+      -->
+    </ul>
+
+    <div class="hero-bio">
+      <!-- "second-year" needs updating each October; PhD started October 2025. -->
+      <p><span class="m" data-e="yx">I</span> am a second-year PhD student in the School of Electronic Engineering and Computer Science at Queen Mary University of London, supervised by <span class="m" data-e="mp"><a href="https://www.seresearch.qmul.ac.uk/people/mpoesio" target="_blank" rel="noopener">Prof.&nbsp;Massimo Poesio</a></span> and <span class="m" data-e="jy"><a href="https://www.seresearch.qmul.ac.uk/chcc/people/jyu/" target="_blank" rel="noopener">Dr&nbsp;Juntao Yu</a></span>. <span class="m" data-e="yx">My</span> PhD is about disagreement in coreference resolution, the task of working out which expressions in a text refer to the same thing. Systems are usually trained and scored as if every expression had exactly one correct interpretation, yet readers often, and legitimately, disagree. <span class="m" data-e="yx">My</span> thesis project, <em>Perspective Modelling in Coreference Resolution</em>, asks how coreference should be evaluated, modelled and learned when a text supports more than one valid reading.</p>
+      <p><span class="m" data-e="yx">I</span> also have a second line of work, in cognitive NLP, with <span class="m" data-e="yl">Dr&nbsp;Yunfei Long</span>. It began during <span class="m" data-e="yx">my</span> MSc by Research at the University of Essex and continues today, and it asks how far language models reflect human cognition: what they know about the senses and emotion, and whether they show states like the tip of the tongue. The most recent paper from this line was accepted to Findings of EACL 2027.</p>
+    </div>
+
+    <p class="coref-legend" hidden>
+      <span class="coref-glyph" aria-hidden="true">[ ]<sub>i</sub></span>
+      Names and pronouns in the main text that refer to the same person are linked as coreference chains; people mentioned only once are left unmarked. Hover over or tap a mention, or pick a chain:
+      <span class="coref-buttons"></span>
+    </p>
+  </section>
+
+  <section id="news" class="section" data-nav="news" aria-labelledby="h-news">
+    <h2 id="h-news">News</h2>
+    <div class="section-body">
+      <ol class="news">
+        <!-- COPY-BLOCK: NEWS ITEM. Newest at the top. Keep at most 6 items.
+             datetime = year-month (2026-01) or full date (2026-01-15).
+        <li class="news-item">
+          <time datetime="2026-01">Jan 2026</time>
+          <p>Text of the news item.</p>
+        </li>
+        /COPY-BLOCK -->
+        <li class="news-item">
+          <time datetime="2026-11">Nov 2026</time>
+          <p>“Knowing Without Naming” was accepted to <strong>Findings of EACL 2027</strong> (Athens, 9–14 March 2027).</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-10">Oct 2026</time>
+          <p>Gave a talk on evaluating coreference under annotator disagreement at the 4th yearly workshop of the DeMeVa project (Dealing with Meaning Variation in NLP), Utrecht University.</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-09">Sep 2026</time>
+          <p>Teaching assistant for ECS763 Natural Language Processing at Queen Mary this semester.</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-02">Feb 2026</time>
+          <p>“Irony Detection, Reasoning, and Understanding in Zero-Shot Learning” appeared in IEEE Transactions on Artificial Intelligence 7(2).</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2025-11">Nov 2025</time>
+          <p>New preprint on in-context demonstration selection, “Learn to Select”, is on arXiv.</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2025-10">Oct 2025</time>
+          <p>Started <span class="m" data-e="yx">my</span> PhD at Queen Mary University of London with <span class="m" data-e="mp">Massimo Poesio</span> and <span class="m" data-e="jy">Juntao Yu</span>.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="research" class="section" data-nav="research" aria-labelledby="h-research">
+    <h2 id="h-research">Research</h2>
+    <div class="section-body">
+      <!-- Two parallel lines of work. Names here follow the COREFERENCE RULES like everywhere else. -->
+      <ul class="interests">
+        <li>
+          <h3>Disagreement in coreference</h3>
+          <p class="interest-with">PhD thesis, with <span class="m" data-e="mp">Massimo Poesio</span> and <span class="m" data-e="jy">Juntao Yu</span></p>
+          <p>How coreference resolution should be evaluated, modelled and learned when a text supports more than one valid reading. Annotator disagreement is treated as evidence about the readings people actually hold, not as noise around a single gold answer.</p>
+        </li>
+        <li>
+          <h3>Cognitive NLP</h3>
+          <p class="interest-with">Ongoing work with <span class="m" data-e="yl">Yunfei Long</span></p>
+          <p>How far language models reflect human cognition: sensory and embodied knowledge in models trained on text, emotion and irony, and the gap between knowing a word and being able to produce it.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="publications" class="section" data-nav="publications" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Publications</h2>
+    <div class="section-body">
+      <div class="pub-filter" role="group" aria-label="Filter publications by type" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+        <button type="button" data-filter="conference" aria-pressed="false">Conference <span class="count"></span></button>
+        <button type="button" data-filter="journal" aria-pressed="false">Journal <span class="count"></span></button>
+        <button type="button" data-filter="workshop" aria-pressed="false">Workshop <span class="count"></span></button>
+        <button type="button" data-filter="preprint" aria-pressed="false">Preprint <span class="count"></span></button>
+      </div>
+
+      <!-- COPY-BLOCK: PUBLICATION
+           1. Find the year group (<section class="pub-year">) or copy one for a new year; newest year first.
+              A new year group needs: <section class="pub-year" aria-labelledby="yYYYY"><h3 id="yYYYY">YYYY</h3><ol class="pubs"> … </ol></section>
+           2. Paste the <li> below inside its <ol class="pubs">, newest first.
+           3. data-type must be exactly one of: conference | journal | workshop | preprint
+              The text in <span class="tag"> must match: Conference | Journal | Workshop | Preprint
+           4. id = BibTeX key (letters, digits, hyphens only); must be unique on the page.
+           5. Delete any link line you do not have. Delete the pub-summary line if unused.
+           6. Paste BibTeX between <code> and </code>; replace & with &amp;.
+           7. Author list: names as printed, comma-separated, ", and " before the last author.
+
+        <li class="pub" id="xia2027key" data-type="journal">
+          <p class="pub-meta"><span class="tag">Journal</span> <span class="venue"><abbr title="Full Venue Name">ABBR</abbr> 2027</span></p>
+          <p class="pub-title">Title of the Paper</p>
+          <p class="pub-authors"><span class="m self" data-e="yx">Yuhan Xia</span>, Other Author, and <span class="m" data-e="yl">Yunfei Long</span></p>
+          <p class="pub-venue">Full venue line: proceedings or journal name, volume, pages, year.</p>
+          <p class="pub-summary">One-sentence summary (optional).</p>
+          <div class="pub-links links">
+            <a href="URL-TO-PDF" data-kind="pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="https://doi.org/10.xxxx/xxxxx" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+            <a href="https://arxiv.org/abs/xxxx.xxxxx" data-kind="arxiv" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://github.com/…" data-kind="code" target="_blank" rel="noopener">Code</a>
+            <details class="bib"><summary>BibTeX</summary><pre><code>@article{xia2027key,
+          title  = {…},
+          author = {Xia, Yuhan and …},
+          year   = {2027}
+        }</code></pre></details>
+          </div>
+        </li>
+      /COPY-BLOCK -->
+
+      <section class="pub-year" aria-labelledby="y2027">
+        <h3 id="y2027">2027</h3>
+        <ol class="pubs">
+          <li class="pub" id="xia2027knowing" data-type="conference">
+            <p class="pub-meta"><span class="tag">Conference</span> <span class="venue"><abbr title="Findings of the Association for Computational Linguistics: EACL 2027">Findings of EACL</abbr> 2027</span> <span class="note">to appear</span></p>
+            <p class="pub-title">Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It</p>
+            <p class="pub-authors"><span class="m self" data-e="yx">Yuhan Xia</span>, Jinming Zhang, <span class="m" data-e="ycl">Yucheng Lin</span>, <span class="m" data-e="yl">Yunfei Long</span>, and <span class="m" data-e="mp">Massimo Poesio</span></p>
+            <p class="pub-venue">Findings of the Association for Computational Linguistics: EACL 2027, Athens, Greece. To appear.</p>
+            <p class="pub-summary">Do language models have anything like a tip-of-the-tongue state? On a bilingual set of definition-to-word items, models often fail to produce a word that a first-letter cue then unlocks: the word is available but not accessible, and the models’ own reports do not tell this state apart from not knowing.</p>
+            <div class="pub-links links">
+              <!-- Links to add after the camera-ready: <a href="URL" data-kind="pdf" target="_blank" rel="noopener">PDF</a> <a href="URL" data-kind="code" target="_blank" rel="noopener">Code</a> -->
+              <details class="bib"><summary>BibTeX</summary><pre><code>@inproceedings{xia2027knowing,
+  title     = {Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It},
+  author    = {Xia, Yuhan and Zhang, Jinming and Lin, Yucheng and Long, Yunfei and Poesio, Massimo},
+  booktitle = {Findings of the Association for Computational Linguistics: EACL 2027},
+  address   = {Athens, Greece},
+  publisher = {Association for Computational Linguistics},
+  year      = {2027},
+  note      = {To appear}
+}</code></pre></details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="pub-year" aria-labelledby="y2026">
+        <h3 id="y2026">2026</h3>
+        <ol class="pubs">
+          <li class="pub" id="zhao2026sensory" data-type="journal">
+            <p class="pub-meta"><span class="tag">Journal</span> <span class="venue"><span lang="zh-Hans">中国语文</span> 2026</span> <span class="note">in Chinese</span></p>
+            <p class="pub-title"><span lang="zh-Hans">大语言模型的感官知识表征研究</span> <span class="pub-title-gloss">[A study of sensory knowledge representation in large language models]</span></p>
+            <p class="pub-authors"><span class="m" data-e="qz">Qingqing Zhao</span>, <span class="m self" data-e="yx">Yuhan Xia</span>, and <span class="m" data-e="yl">Yunfei Long</span></p>
+            <p class="pub-venue"><span lang="zh-Hans">中国语文</span> (Studies of the Chinese Language), 2026, No. 4. In Chinese.</p>
+            <div class="pub-links links">
+              <details class="bib"><summary>BibTeX</summary><pre><code>@article{zhao2026sensory,
+  title   = {<span lang="zh-Hans">大语言模型的感官知识表征研究</span>},
+  author  = {<span lang="zh-Hans">赵青青</span> and <span lang="zh-Hans">夏宇涵</span> and <span lang="zh-Hans">龙云飞</span>},
+  journal = {<span lang="zh-Hans">中国语文</span>},
+  number  = {4},
+  year    = {2026}
+}</code></pre></details>
+            </div>
+          </li>
+          <li class="pub" id="yi2026irony" data-type="journal">
+            <p class="pub-meta"><span class="tag">Journal</span> <span class="venue"><abbr title="IEEE Transactions on Artificial Intelligence">IEEE TAI</abbr> 2026</span></p>
+            <p class="pub-title">Irony Detection, Reasoning, and Understanding in Zero-Shot Learning</p>
+            <p class="pub-authors">Peiling Yi, <span class="m self" data-e="yx">Yuhan Xia</span>, and <span class="m" data-e="yl">Yunfei Long</span></p>
+            <p class="pub-venue">IEEE Transactions on Artificial Intelligence, 7(2): 740–754, 2026.</p>
+            <p class="pub-summary">Irony-focused prompts help large language models detect irony zero-shot across datasets and explain their decisions.</p>
+            <div class="pub-links links">
+              <a href="https://doi.org/10.1109/TAI.2025.3579452" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+              <a href="https://arxiv.org/abs/2501.16884" data-kind="arxiv" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/yipeiling/Irony" data-kind="code" target="_blank" rel="noopener">Code</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@article{yi2026irony,
+  title   = {Irony Detection, Reasoning, and Understanding in Zero-Shot Learning},
+  author  = {Yi, Peiling and Xia, Yuhan and Long, Yunfei},
+  journal = {IEEE Transactions on Artificial Intelligence},
+  volume  = {7},
+  number  = {2},
+  pages   = {740--754},
+  year    = {2026},
+  doi     = {10.1109/TAI.2025.3579452}
+}</code></pre></details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="pub-year" aria-labelledby="y2025">
+        <h3 id="y2025">2025</h3>
+        <ol class="pubs">
+          <li class="pub" id="jiang2025learn" data-type="preprint">
+            <p class="pub-meta"><span class="tag">Preprint</span> <span class="venue">arXiv 2025</span></p>
+            <p class="pub-title">Learn to Select: Exploring Label Distribution Divergence for In-Context Demonstration Selection in Text Classification</p>
+            <p class="pub-authors">Ye Jiang, Taihang Wang, Youzheng Liu, Yimin Wang, <span class="m self" data-e="yx">Yuhan Xia</span>, and <span class="m" data-e="yl">Yunfei Long</span></p>
+            <p class="pub-venue">arXiv preprint arXiv:2511.10675, 2025.</p>
+            <p class="pub-summary">Selects in-context examples by label-distribution match as well as semantic similarity.</p>
+            <div class="pub-links links">
+              <a href="https://arxiv.org/abs/2511.10675" data-kind="arxiv" target="_blank" rel="noopener">arXiv</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@article{jiang2025learn,
+  title   = {Learn to Select: Exploring Label Distribution Divergence for In-Context Demonstration Selection in Text Classification},
+  author  = {Jiang, Ye and Wang, Taihang and Liu, Youzheng and Wang, Yimin and Xia, Yuhan and Long, Yunfei},
+  journal = {arXiv preprint arXiv:2511.10675},
+  year    = {2025}
+}</code></pre></details>
+            </div>
+          </li>
+          <li class="pub" id="zhao2025leveraging" data-type="journal">
+            <p class="pub-meta"><span class="tag">Journal</span> <span class="venue"><abbr title="Information Processing &amp; Management">IP&amp;M</abbr> 2025</span> <span class="note">co-corresponding author</span></p>
+            <p class="pub-title">Leveraging Sensory Knowledge into Text-to-Text Transfer Transformer for Enhanced Emotion Analysis</p>
+            <p class="pub-authors"><span class="m" data-e="qz">Qingqing Zhao</span>, <span class="m self" data-e="yx">Yuhan Xia</span>, <span class="m" data-e="yl">Yunfei Long</span>, <span class="m" data-e="gx">Ge Xu</span>, and <span class="m" data-e="jw">Jia Wang</span></p>
+            <p class="pub-venue">Information Processing &amp; Management, 62(1): 103876, 2025.</p>
+            <p class="pub-summary">The journal-length extension of SensoryT5: sensory knowledge brought into T5 for emotion analysis.</p>
+            <div class="pub-links links">
+              <a href="https://doi.org/10.1016/j.ipm.2024.103876" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+              <a href="https://qmro.qmul.ac.uk/handle/123456789/114601" data-kind="oa" target="_blank" rel="noopener">Open access</a>
+              <a href="https://github.com/YuhanXia0809/SensoryT5" data-kind="code" target="_blank" rel="noopener">Code</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@article{zhao2025leveraging,
+  title   = {Leveraging Sensory Knowledge into Text-to-Text Transfer Transformer for Enhanced Emotion Analysis},
+  author  = {Zhao, Qingqing and Xia, Yuhan and Long, Yunfei and Xu, Ge and Wang, Jia},
+  journal = {Information Processing \&amp; Management},
+  volume  = {62},
+  number  = {1},
+  pages   = {103876},
+  year    = {2025},
+  doi     = {10.1016/j.ipm.2024.103876}
+}</code></pre></details>
+            </div>
+          </li>
+          <li class="pub" id="huang2025prompt4ljp" data-type="journal">
+            <p class="pub-meta"><span class="tag">Journal</span> <span class="venue"><abbr title="The Journal of Supercomputing">J. Supercomput.</abbr> 2025</span></p>
+            <p class="pub-title">Prompt4LJP: Prompt Learning for Legal Judgment Prediction</p>
+            <p class="pub-authors">Qiongyan Huang, <span class="m self" data-e="yx">Yuhan Xia</span>, <span class="m" data-e="yl">Yunfei Long</span>, Hui Fang, Ruiwei Liang, Yin Guan, and <span class="m" data-e="gx">Ge Xu</span></p>
+            <p class="pub-venue">The Journal of Supercomputing, 81(2): 420, 2025.</p>
+            <div class="pub-links links">
+              <a href="https://doi.org/10.1007/s11227-025-06945-0" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@article{huang2025prompt4ljp,
+  title   = {Prompt4LJP: Prompt Learning for Legal Judgment Prediction},
+  author  = {Huang, Qiongyan and Xia, Yuhan and Long, Yunfei and Fang, Hui and Liang, Ruiwei and Guan, Yin and Xu, Ge},
+  journal = {The Journal of Supercomputing},
+  volume  = {81},
+  number  = {2},
+  pages   = {420},
+  year    = {2025},
+  doi     = {10.1007/s11227-025-06945-0}
+}</code></pre></details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="pub-year" aria-labelledby="y2024">
+        <h3 id="y2024">2024</h3>
+        <ol class="pubs">
+          <li class="pub" id="lin2024augmenting" data-type="workshop">
+            <p class="pub-meta"><span class="tag">Workshop</span> <span class="venue"><abbr title="Chinese Lexical Semantics Workshop">CLSW</abbr> 2024</span></p>
+            <p class="pub-title">Augmenting Emotion Features in Irony Detection with Large Language Modeling</p>
+            <p class="pub-authors"><span class="m" data-e="ycl">Yucheng Lin</span>, <span class="m self" data-e="yx">Yuhan Xia</span>, and <span class="m" data-e="yl">Yunfei Long</span></p>
+            <p class="pub-venue">Chinese Lexical Semantics (CLSW 2024), Lecture Notes in Computer Science, Springer, pp. 196–206.</p>
+            <div class="pub-links links">
+              <a href="https://doi.org/10.1007/978-981-96-3512-2_15" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+              <a href="https://arxiv.org/abs/2404.12291" data-kind="arxiv" target="_blank" rel="noopener">arXiv</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@inproceedings{lin2024augmenting,
+  title     = {Augmenting Emotion Features in Irony Detection with Large Language Modeling},
+  author    = {Lin, Yucheng and Xia, Yuhan and Long, Yunfei},
+  booktitle = {Chinese Lexical Semantics (CLSW 2024)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer Nature Singapore},
+  pages     = {196--206},
+  year      = {2025},
+  doi       = {10.1007/978-981-96-3512-2_15}
+}</code></pre></details>
+            </div>
+          </li>
+          <li class="pub" id="xia-etal-2024-sensoryt5" data-type="workshop">
+            <p class="pub-meta"><span class="tag">Workshop</span> <span class="venue"><abbr title="Workshop on Cognitive Aspects of the Lexicon">CogALex</abbr> @ LREC-COLING 2024</span></p>
+            <p class="pub-title">SensoryT5: Infusing Sensorimotor Norms into T5 for Enhanced Fine-grained Emotion Classification</p>
+            <p class="pub-authors"><span class="m self" data-e="yx">Yuhan Xia</span>, <span class="m" data-e="qz">Qingqing Zhao</span>, <span class="m" data-e="yl">Yunfei Long</span>, <span class="m" data-e="gx">Ge Xu</span>, and <span class="m" data-e="jw">Jia Wang</span></p>
+            <p class="pub-venue">Proceedings of the Workshop on Cognitive Aspects of the Lexicon @ LREC-COLING 2024, pp. 162–174, Torino, Italia.</p>
+            <p class="pub-summary">Adds sensorimotor norms to T5’s attention mechanism to improve fine-grained emotion classification.</p>
+            <div class="pub-links links">
+              <a href="https://aclanthology.org/2024.cogalex-1.19/" data-kind="paper" target="_blank" rel="noopener">Paper</a>
+              <a href="https://aclanthology.org/2024.cogalex-1.19.pdf" data-kind="pdf" target="_blank" rel="noopener">PDF</a>
+              <a href="https://arxiv.org/abs/2403.15574" data-kind="arxiv" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/YuhanXia0809/SensoryT5" data-kind="code" target="_blank" rel="noopener">Code</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@inproceedings{xia-etal-2024-sensoryt5,
+  title     = {{S}ensory{T}5: Infusing Sensorimotor Norms into {T}5 for Enhanced Fine-grained Emotion Classification},
+  author    = {Xia, Yuhan and Zhao, Qingqing and Long, Yunfei and Xu, Ge and Wang, Jia},
+  booktitle = {Proceedings of the Workshop on Cognitive Aspects of the Lexicon @ {LREC}-{COLING} 2024},
+  month     = may,
+  year      = {2024},
+  address   = {Torino, Italia},
+  publisher = {ELRA and ICCL},
+  url       = {https://aclanthology.org/2024.cogalex-1.19/},
+  pages     = {162--174}
+}</code></pre></details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="pub-year" aria-labelledby="y2023">
+        <h3 id="y2023">2023</h3>
+        <ol class="pubs">
+          <li class="pub" id="xia2023sensory" data-type="workshop">
+            <p class="pub-meta"><span class="tag">Workshop</span> <span class="venue"><abbr title="Chinese Lexical Semantics Workshop">CLSW</abbr> 2023</span></p>
+            <p class="pub-title">Sensory Features in Affective Analysis: A Study Based on Neural Network Models</p>
+            <p class="pub-authors"><span class="m self" data-e="yx">Yuhan Xia</span>, <span class="m" data-e="qz">Qingqing Zhao</span>, <span class="m" data-e="yl">Yunfei Long</span>, and <span class="m" data-e="gx">Ge Xu</span></p>
+            <p class="pub-venue">Chinese Lexical Semantics (CLSW 2023), Lecture Notes in Computer Science, Springer, pp. 52–60.</p>
+            <div class="pub-links links">
+              <a href="https://doi.org/10.1007/978-981-97-0586-3_5" data-kind="doi" target="_blank" rel="noopener">DOI</a>
+              <details class="bib"><summary>BibTeX</summary><pre><code>@inproceedings{xia2023sensory,
+  title     = {Sensory Features in Affective Analysis: A Study Based on Neural Network Models},
+  author    = {Xia, Yuhan and Zhao, Qingqing and Long, Yunfei and Xu, Ge},
+  booktitle = {Chinese Lexical Semantics (CLSW 2023)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer Nature Singapore},
+  pages     = {52--60},
+  year      = {2024},
+  doi       = {10.1007/978-981-97-0586-3_5}
+}</code></pre></details>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </section>
+
+  <section id="education" class="section" data-nav="cv" aria-labelledby="h-edu">
+    <h2 id="h-edu">Education</h2>
+    <div class="section-body">
+      <ol class="cv-list">
+        <!-- COPY-BLOCK: CV ENTRY (education / experience / award). Newest first.
+             "– present" for ongoing. Delete the cv-note line if unused.
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2024">2024</time> – present</p>
+          <div class="cv-what">
+            <h3>Title of the entry</h3>
+            <p class="cv-where">Institution · Place</p>
+            <p class="cv-note">Optional note.</p>
+          </div>
+        </li>
+        /COPY-BLOCK -->
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2025-10">Oct 2025</time> – present</p>
+          <div class="cv-what">
+            <h3>PhD student</h3>
+            <p class="cv-where">Queen Mary University of London, School of Electronic Engineering and Computer Science · London, UK</p>
+            <p class="cv-note">Supervisors: <span class="m" data-e="mp">Prof.&nbsp;Massimo Poesio</span> and <span class="m" data-e="jy">Dr&nbsp;Juntao Yu</span>.</p>
+            <p class="cv-note">Topic: Perspective Modelling in Coreference Resolution.</p>
+            <p class="cv-note">Funded by the China Scholarship Council (CSC).</p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2023-04">Apr 2023</time> – <time datetime="2024-10">Oct 2024</time></p>
+          <div class="cv-what">
+            <h3>MSc by Research, Computer Science</h3>
+            <p class="cv-where">University of Essex · Colchester, UK</p>
+            <p class="cv-note">Supervisor: <span class="m" data-e="yl">Dr&nbsp;Yunfei Long</span>.</p>
+            <p class="cv-note">Thesis: Developing Automatic Hate Speech Detection Methods Based on Text Processing.</p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2018-09">Sep 2018</time> – <time datetime="2022-06">Jun 2022</time></p>
+          <div class="cv-what">
+            <h3>BSc, Information and Computing Science</h3>
+            <p class="cv-where">Xi’an Jiaotong-Liverpool University and University of Liverpool · Suzhou, China</p>
+            <p class="cv-note">First Class Honours from both universities.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="experience" class="section" data-nav="cv" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <div class="section-body">
+      <ol class="cv-list">
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2024-03">Mar 2024</time> – <time datetime="2024-08">Aug 2024</time></p>
+          <div class="cv-what">
+            <h3>Research Assistant</h3>
+            <p class="cv-where">University of Essex · Colchester, UK</p>
+            <p class="cv-note">Knowledge-base methods for automatic, explainable ICD coding.</p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2023-09">Sep 2023</time> – <time datetime="2024-02">Feb 2024</time></p>
+          <div class="cv-what">
+            <h3>Graduate Laboratory Assistant</h3>
+            <p class="cv-where">University of Essex · Colchester, UK</p>
+            <p class="cv-note">Undergraduate and master’s courses in Natural Language Engineering: course design, development and lab teaching.</p>
+          </div>
+        </li>
+        <li class="cv-item">
+          <p class="cv-when"><time datetime="2021-06">Jun 2021</time> – <time datetime="2021-07">Jul 2021</time></p>
+          <div class="cv-what">
+            <h3>System Development Intern</h3>
+            <p class="cv-where">Ecovacs Robotics · Suzhou, China</p>
+            <p class="cv-note">Rebuilt UiPath automation workflows on UiBot and managed the supporting databases.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="service" class="section" data-nav="cv" aria-labelledby="h-svc">
+    <h2 id="h-svc">Teaching &amp; service</h2>
+    <div class="section-body">
+      <!-- COPY-BLOCK: one line per item: <li><span class="cv-when">2025</span> Reviewer, ACL Rolling Review</li> -->
+      <h3>Teaching</h3>
+      <ul class="plain-list">
+        <li><span class="cv-when">2026/27</span> Teaching assistant, ECS763 Natural Language Processing, Queen Mary University of London (lab sessions)</li>
+        <li><span class="cv-when">2023/24</span> Graduate laboratory assistant, Natural Language Engineering, University of Essex</li>
+      </ul>
+      <h3>Reviewing</h3>
+      <ul class="plain-list">
+        <li>Reviewer, AAAI 2027</li>
+      </ul>
+      <h3>Talks</h3>
+      <ul class="plain-list">
+        <li><span class="cv-when">Oct 2026</span> 4th yearly workshop of the DeMeVa project (Dealing with Meaning Variation in NLP), Utrecht University</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="awards" class="section" data-nav="cv" aria-labelledby="h-awards">
+    <h2 id="h-awards">Awards</h2>
+    <div class="section-body">
+      <ul class="plain-list">
+        <li>First Class Honours, University of Liverpool (2022)</li>
+        <li>First Class Honours, Xi’an Jiaotong-Liverpool University (2022)</li>
+        <li>University-level Outstanding Student Representative, Xi’an Jiaotong-Liverpool University</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section" data-nav="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <div class="section-body">
+      <p><span class="m" data-e="yx">I</span> am always happy to talk about coreference, annotator disagreement, or what language models know. Email is the best way to reach <span class="m" data-e="yx">me</span>.</p>
+      <ul class="links contact-links">
+        <!-- The address is written as character references on purpose (it keeps simple spam harvesters away). -->
+        <li><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#120;&#105;&#97;&#121;&#117;&#104;&#97;&#110;&#48;&#56;&#48;&#57;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#120;&#105;&#97;&#121;&#117;&#104;&#97;&#110;&#48;&#56;&#48;&#57;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></li>
+        <li><a href="https://scholar.google.com/citations?user=BwIhkuIAAAAJ" target="_blank" rel="me noopener" data-print="scholar.google.com/citations?user=BwIhkuIAAAAJ">Google Scholar</a></li>
+        <li><a href="https://github.com/YuhanXia0809" target="_blank" rel="me noopener" data-print="github.com/YuhanXia0809">GitHub</a></li>
+      </ul>
+      <address class="contact-addr">School of Electronic Engineering and Computer Science, Queen Mary University of London, Mile End Road, London E1 4NS, UK</address>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Yuhan Xia · Last updated <time datetime="2026-11">November 2026</time></p>
+    <p class="print-only">yuhanxia0809.github.io</p>
+  </div>
+</footer>
+<div id="sr-status" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
